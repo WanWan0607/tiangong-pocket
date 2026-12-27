@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="310" viewBox="0 0 650 310">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#235599"/><stop offset=".52" stop-color="#8dc6e5"/><stop offset=".73" stop-color="#ffdaaf"/><stop offset=".74" stop-color="#7cb3cc"/><stop offset="1" stop-color="#20599d"/></linearGradient>
+<pattern id="w" width="12" height="15" patternUnits="userSpaceOnUse"><rect width="12" height="15" fill="#5282aa"/><rect width="8" height="11" fill="#224b7d"/></pattern>
+<g id="campus"><path fill="#598eb0" d="M120 224v-43l68-23 37 25 97-22 37 32 120-9 110-22 61 24v38"/>
+<path fill="#f7d4a6" d="M242 217v-47h94v-15h147v12h123v50z"/><path fill="url(#w)" d="M243 217v-43h96v-15h150v12h117v46z"/>
+<path fill="#fae6c8" d="M374 217V132h27V96h41v36h22v85z"/><path fill="#e8aa7f" d="M442 96l17 10v26l20 6v79h-37z"/><path fill="#24548b" d="M393 97l28-25 29 25zM397 149h48v68h-48z"/><path stroke="#fff0d3" stroke-width="5" d="M405 150v67m12-67v67m12-67v67m12-67v67"/><path stroke="#193f6e" stroke-width="2" d="M421 76V52"/><path fill="#f77952" d="M422 52l21 5-21 6z"/><circle cx="421" cy="116" r="13" fill="#fcf5dc" stroke="#26557d" stroke-width="3"/><path d="M421 107v9l6 4" fill="none" stroke="#26557d" stroke-width="2"/>
+<path fill="#1a5575" d="M0 225v-25q60-43 95 0 42-58 80-4 35-66 86 0 31-24 48 9 24-40 48 0 17-24 35 9h64q19-32 40-11 17-39 43-12 32-62 74-12 24-26 37-15v61z"/>
+<path stroke="#ffd8af" stroke-width="4" d="M0 225h650"/></g>
+</defs>
+<rect width="650" height="310" fill="url(#sky)"/><circle cx="521" cy="131" r="43" fill="#fff3ce"/><path fill="#fff" opacity=".45" d="M455 78q18-9 35-6 27-31 49-4 19-8 41 10zM213 106q33-24 70-12 25-15 55 12z"/><path fill="none" stroke="#fff" stroke-width="2.5" d="M319 58q10-3 16 6 5-8 14-8m-2-15q7-2 12 5 4-6 11-6m127 56q8-2 12 5 4-7 13-6"/>
+<use href="#campus"/><use href="#campus" transform="translate(0 346) scale(1 -.53)" opacity=".37"/><path stroke="#ffebcc" stroke-width="2" opacity=".72" d="M475 239h67m-39 6h61m-117 14h65m7 0h14m-150 9h86m21 8h66m-46 9h26m-260-49h82m-34 11h90m-113 42h129"/>
+</svg>
